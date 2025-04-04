@@ -13,11 +13,12 @@
 
 | 번호 | 제목                                | 설명 |
 |------|-------------------------------------|------|
-| 1️⃣   | [프로젝트 개요 및 배경](wiki/1.프로젝트 개요 및 배경) | 프로젝트 개발 목적, 문제 정의, 기대 효과 소개 |
-| 2️⃣   | [기술 스택 및 시스템 아키텍처](wiki/2.기술 스택 및 시스템 아키텍처) | 사용한 기술, 시스템 구성 및 아키텍처 설명 |
-| 3️⃣   | [핵심 기능 설명 및 화면 구성](wiki/3.핵심 기능 설명 및 화면 구성) | 주요 기능 설명 및 UI/UX 화면 캡처 포함 |
-| 4️⃣   | [창업 플랜 및 비즈니스 모델](wiki/4.창업 플랜 및 비즈니스 모델) | 비즈니스 모델, 수익 구조, 성장 전략 등 |
-| 5️⃣   | [개발 프로세스 및 기여 내역](wiki/5.개발 프로세스 및 기여 내역) | 팀원별 역할, 개발 일정 및 회고 내용 정리 |
+| 1️⃣   | [프로젝트 개요 및 배경](https://github.com/JobTube-Career-coaching/JobTube/wiki/1.-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94-%EB%B0%8F-%EB%B0%B0%EA%B2%BD) | 프로젝트 개발 목적, 문제 정의, 기대 효과 소개 |
+| 2️⃣   | [기술 스택 및 시스템 아키텍처](https://github.com/JobTube-Career-coaching/JobTube/wiki/2.-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98) | 사용한 기술, 시스템 구성 및 아키텍처 설명 |
+| 3️⃣   | [핵심 기능 설명 및 화면 구성](https://github.com/JobTube-Career-coaching/JobTube/wiki/3.-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85-%EB%B0%8F-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1) | 주요 기능 설명 및 UI/UX 화면 캡처 포함 |
+| 4️⃣   | [창업 플랜 및 비즈니스 모델](https://github.com/JobTube-Career-coaching/JobTube/wiki/4.-%EC%B0%BD%EC%97%85-%ED%94%8C%EB%9E%9C-%EB%B0%8F-%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4-%EB%AA%A8%EB%8D%B8) | 비즈니스 모델, 수익 구조, 성장 전략 등 |
+| 5️⃣   | [개발 프로세스 및 기여 내역](https://github.com/JobTube-Career-coaching/JobTube/wiki/5.-%EA%B0%9C%EB%B0%9C-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%B0%8F-%EA%B8%B0%EC%97%AC-%EB%82%B4%EC%97%AD) | 팀원별 역할, 개발 일정 및 회고 내용 정리 |
+
 
 ---
 
