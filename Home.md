@@ -49,6 +49,22 @@
 
 ---
 
+
+
+## 🗂️ Repositories 바로가기
+
+- [📂 Front-end Repository](https://github.com/JobTube-Career-coaching/Front-end)
+- [📂 Back-end Repository](https://github.com/JobTube-Career-coaching/Back-end)
+- [📂 JobTube (통합) Repository](https://github.com/JobTube-Career-coaching/JobTube)
+
+---
+
+
+
+
+
+
+
 ## 💡 주요 활용 시나리오
 
 1. **키워드 입력**  
