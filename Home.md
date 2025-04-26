@@ -53,9 +53,11 @@
 
 ## 🗂️ Repositories 바로가기
 
-- [📂 Front-end Repository](https://github.com/JobTube-Career-coaching/Front-end)
-- [📂 Back-end Repository](https://github.com/JobTube-Career-coaching/Back-end)
-- [📂 JobTube (통합) Repository](https://github.com/JobTube-Career-coaching/JobTube)
+- [📂   Front-end Repository](https://github.com/JobTube-Career-coaching/Front-end)
+- [📂   Back-end Repository](https://github.com/JobTube-Career-coaching/Back-end)
+- [📂   JobTube Repository](https://github.com/JobTube-Career-coaching/JobTube)
+
+
 
 ---
 
